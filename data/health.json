@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-09T19:48:17.196Z",
+  "checked_at": "2026-12-10T21:44:08.690Z",
   "total": 116,
-  "healthy": 95,
-  "failed": 21,
+  "healthy": 94,
+  "failed": 22,
   "apis": [
     {
       "id": "anthropic",
@@ -10,12 +10,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 98
+        "ms": 111
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 266
+        "ms": 435
       }
     },
     {
@@ -24,12 +24,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 207
+        "ms": 545
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 232
+        "ms": 408
       }
     },
     {
@@ -38,12 +38,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 328
+        "ms": 468
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 467
+        "ms": 592
       }
     },
     {
@@ -52,12 +52,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 49
+        "ms": 31
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 151
+        "ms": 379
       }
     },
     {
@@ -66,12 +66,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 105
+        "ms": 94
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 187
+        "ms": 162
       }
     },
     {
@@ -80,273 +80,7 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 463
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 340
-      }
-    },
-    {
-      "id": "cat-facts",
-      "name": "Cat Facts API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 230
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 144
-      }
-    },
-    {
-      "id": "cataas",
-      "name": "Cataas",
-      "website": {
-        "ok": false,
-        "status": 404,
-        "ms": 380
-      },
-      "docs": {
-        "ok": false,
-        "status": 404,
-        "ms": 320
-      }
-    },
-    {
-      "id": "dog-ceo",
-      "name": "Dog CEO API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 300
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 393
-      }
-    },
-    {
-      "id": "http-dogs",
-      "name": "HTTP Dogs",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 265
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 146
-      }
-    },
-    {
-      "id": "anilist",
-      "name": "AniList API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 146
-      },
-      "docs": {
-        "ok": false,
-        "status": 404,
-        "ms": 87
-      }
-    },
-    {
-      "id": "jikan",
-      "name": "Jikan",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 243
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 1126
-      }
-    },
-    {
-      "id": "google-books",
-      "name": "Google Books API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 53
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 614
-      }
-    },
-    {
-      "id": "open-library",
-      "name": "Open Library API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 243
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 438
-      }
-    },
-    {
-      "id": "clearbit-logo",
-      "name": "Clearbit Logo API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 175
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 705
-      }
-    },
-    {
-      "id": "domainsdb",
-      "name": "DomainsDB",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 270
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 165
-      }
-    },
-    {
-      "id": "holidayapi",
-      "name": "Holiday API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 131
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 201
-      }
-    },
-    {
-      "id": "aws",
-      "name": "AWS APIs",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 177
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 111
-      }
-    },
-    {
-      "id": "cloudflare",
-      "name": "Cloudflare API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 103
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 138
-      }
-    },
-    {
-      "id": "google-cloud",
-      "name": "Google Cloud APIs",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 161
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 181
-      }
-    },
-    {
-      "id": "shopify",
-      "name": "Shopify Admin API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 79
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 210
-      }
-    },
-    {
-      "id": "woocommerce",
-      "name": "WooCommerce REST API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 17
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 220
-      }
-    },
-    {
-      "id": "binance",
-      "name": "Binance API",
-      "website": {
-        "ok": true,
-        "status": 202,
-        "ms": 92
-      },
-      "docs": {
-        "ok": true,
-        "status": 202,
-        "ms": 564
-      }
-    },
-    {
-      "id": "coinpaprika",
-      "name": "CoinPaprika API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 116
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 487
-      }
-    },
-    {
-      "id": "currencyapi",
-      "name": "CurrencyAPI",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 174
+        "ms": 468
       },
       "docs": {
         "ok": true,
@@ -355,12 +89,152 @@
       }
     },
     {
-      "id": "datausa",
-      "name": "Data USA API",
+      "id": "cat-facts",
+      "name": "Cat Facts API",
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 190
+        "ms": 132
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 121
+      }
+    },
+    {
+      "id": "cataas",
+      "name": "Cataas",
+      "website": {
+        "ok": false,
+        "status": 404,
+        "ms": 560
+      },
+      "docs": {
+        "ok": false,
+        "status": 404,
+        "ms": 483
+      }
+    },
+    {
+      "id": "dog-ceo",
+      "name": "Dog CEO API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 227
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 338
+      }
+    },
+    {
+      "id": "http-dogs",
+      "name": "HTTP Dogs",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 108
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 56
+      }
+    },
+    {
+      "id": "anilist",
+      "name": "AniList API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 120
+      },
+      "docs": {
+        "ok": false,
+        "status": 404,
+        "ms": 120
+      }
+    },
+    {
+      "id": "jikan",
+      "name": "Jikan",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 170
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 299
+      }
+    },
+    {
+      "id": "google-books",
+      "name": "Google Books API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 50
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 285
+      }
+    },
+    {
+      "id": "open-library",
+      "name": "Open Library API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 131
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 189
+      }
+    },
+    {
+      "id": "clearbit-logo",
+      "name": "Clearbit Logo API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 34
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 128
+      }
+    },
+    {
+      "id": "domainsdb",
+      "name": "DomainsDB",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 294
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 133
+      }
+    },
+    {
+      "id": "holidayapi",
+      "name": "Holiday API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 139
       },
       "docs": {
         "ok": true,
@@ -369,31 +243,157 @@
       }
     },
     {
+      "id": "aws",
+      "name": "AWS APIs",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 90
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 27
+      }
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 131
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 73
+      }
+    },
+    {
+      "id": "google-cloud",
+      "name": "Google Cloud APIs",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 128
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 203
+      }
+    },
+    {
+      "id": "shopify",
+      "name": "Shopify Admin API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 73
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 404
+      }
+    },
+    {
+      "id": "woocommerce",
+      "name": "WooCommerce REST API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 41
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 156
+      }
+    },
+    {
+      "id": "binance",
+      "name": "Binance API",
+      "website": {
+        "ok": true,
+        "status": 202,
+        "ms": 58
+      },
+      "docs": {
+        "ok": true,
+        "status": 202,
+        "ms": 394
+      }
+    },
+    {
+      "id": "coinpaprika",
+      "name": "CoinPaprika API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 121
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 108
+      }
+    },
+    {
+      "id": "currencyapi",
+      "name": "CurrencyAPI",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 122
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 197
+      }
+    },
+    {
+      "id": "datausa",
+      "name": "Data USA API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 126
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 37
+      }
+    },
+    {
       "id": "un-data",
       "name": "UN Data APIs",
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 140
+        "ms": 210
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 274
+        "ms": 369
       }
     },
     {
       "id": "world-bank",
       "name": "World Bank API",
       "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 76
+        "ok": false,
+        "status": 403,
+        "ms": 48
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 443
+        "ms": 424
       }
     },
     {
@@ -402,12 +402,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 73
+        "ms": 186
       },
       "docs": {
         "ok": false,
         "status": 404,
-        "ms": 176
+        "ms": 301
       }
     },
     {
@@ -416,12 +416,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 81
+        "ms": 47
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 54
+        "ms": 101
       }
     },
     {
@@ -430,12 +430,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 216
+        "ms": 197
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 67
+        "ms": 84
       }
     },
     {
@@ -444,12 +444,12 @@
       "website": {
         "ok": false,
         "status": 403,
-        "ms": 126
+        "ms": 37
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 696
+        "ms": 677
       }
     },
     {
@@ -458,12 +458,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 124
+        "ms": 255
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 135
+        "ms": 232
       }
     },
     {
@@ -472,12 +472,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 79
+        "ms": 56
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 205
+        "ms": 233
       }
     },
     {
@@ -486,12 +486,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 142
+        "ms": 631
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 375
+        "ms": 577
       }
     },
     {
@@ -500,12 +500,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 405
+        "ms": 381
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 43
+        "ms": 36
       }
     },
     {
@@ -514,12 +514,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 142
+        "ms": 114
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 80
+        "ms": 82
       }
     },
     {
@@ -528,12 +528,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 69
+        "ms": 115
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 115
+        "ms": 112
       }
     },
     {
@@ -542,12 +542,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 99
+        "ms": 121
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 265
+        "ms": 259
       }
     },
     {
@@ -556,12 +556,12 @@
       "website": {
         "ok": false,
         "status": 403,
-        "ms": 68
+        "ms": 70
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 260
+        "ms": 449
       }
     },
     {
@@ -570,12 +570,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 299
+        "ms": 429
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 286
+        "ms": 487
       }
     },
     {
@@ -584,13 +584,13 @@
       "website": {
         "ok": false,
         "status": 0,
-        "ms": 3111,
+        "ms": 2177,
         "error": "fetch failed"
       },
       "docs": {
         "ok": false,
         "status": 0,
-        "ms": 2937,
+        "ms": 2360,
         "error": "fetch failed"
       }
     },
@@ -600,12 +600,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 332
+        "ms": 133
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 244
+        "ms": 94
       }
     },
     {
@@ -614,12 +614,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 280
+        "ms": 398
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 158
+        "ms": 378
       }
     },
     {
@@ -628,12 +628,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 258
+        "ms": 264
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 215
+        "ms": 217
       }
     },
     {
@@ -642,12 +642,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 192
+        "ms": 254
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 185
+        "ms": 289
       }
     },
     {
@@ -656,12 +656,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 129
+        "ms": 65
       },
       "docs": {
         "ok": false,
         "status": 404,
-        "ms": 99
+        "ms": 39
       }
     },
     {
@@ -670,12 +670,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 735
+        "ms": 1104
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 238
+        "ms": 251
       }
     },
     {
@@ -684,12 +684,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 519
+        "ms": 770
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 771
+        "ms": 1014
       }
     },
     {
@@ -698,12 +698,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 361
+        "ms": 429
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 367
+        "ms": 419
       }
     },
     {
@@ -712,12 +712,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 75
+        "ms": 83
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 362
+        "ms": 43
       }
     },
     {
@@ -726,12 +726,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 291
+        "ms": 23
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 246
+        "ms": 13
       }
     },
     {
@@ -740,12 +740,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 535
+        "ms": 141
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 590
+        "ms": 95
       }
     },
     {
@@ -754,12 +754,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 93
+        "ms": 232
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 55
+        "ms": 137
       }
     },
     {
@@ -768,12 +768,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 410
+        "ms": 900
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 845
+        "ms": 1059
       }
     },
     {
@@ -782,12 +782,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 168
+        "ms": 64
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 159
+        "ms": 235
       }
     },
     {
@@ -796,12 +796,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 493
+        "ms": 198
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 193
+        "ms": 216
       }
     },
     {
@@ -810,12 +810,12 @@
       "website": {
         "ok": false,
         "status": 401,
-        "ms": 177
+        "ms": 207
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 93
+        "ms": 181
       }
     },
     {
@@ -824,12 +824,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 82
+        "ms": 70
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 138
+        "ms": 101
       }
     },
     {
@@ -838,12 +838,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 309
+        "ms": 107
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 237
+        "ms": 210
       }
     },
     {
@@ -852,12 +852,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 205
+        "ms": 213
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 2035
+        "ms": 621
       }
     },
     {
@@ -866,12 +866,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 109
+        "ms": 51
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 66
+        "ms": 31
       }
     },
     {
@@ -880,12 +880,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 101
+        "ms": 194
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 63
+        "ms": 87
       }
     },
     {
@@ -894,12 +894,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 159
+        "ms": 342
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 155
+        "ms": 444
       }
     },
     {
@@ -908,12 +908,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 129
+        "ms": 82
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 393
+        "ms": 646
       }
     },
     {
@@ -922,12 +922,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 223
+        "ms": 283
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 183
+        "ms": 342
       }
     },
     {
@@ -936,12 +936,12 @@
       "website": {
         "ok": false,
         "status": 403,
-        "ms": 18
+        "ms": 33
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 388
+        "ms": 505
       }
     },
     {
@@ -950,12 +950,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 1400
+        "ms": 1721
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 1266
+        "ms": 1110
       }
     },
     {
@@ -964,12 +964,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 153
+        "ms": 503
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 475
+        "ms": 720
       }
     },
     {
@@ -978,12 +978,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 439
+        "ms": 593
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 384
+        "ms": 556
       }
     },
     {
@@ -992,12 +992,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 64
+        "ms": 51
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 96
+        "ms": 49
       }
     },
     {
@@ -1006,12 +1006,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 420
+        "ms": 113
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 197
+        "ms": 80
       }
     },
     {
@@ -1020,12 +1020,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 136
+        "ms": 135
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 98
+        "ms": 294
       }
     },
     {
@@ -1034,12 +1034,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 582
+        "ms": 711
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 387
+        "ms": 538
       }
     },
     {
@@ -1053,7 +1053,7 @@
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 137
+        "ms": 186
       }
     },
     {
@@ -1062,12 +1062,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 224
+        "ms": 277
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 175
+        "ms": 541
       }
     },
     {
@@ -1076,12 +1076,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 123
+        "ms": 184
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 105
+        "ms": 254
       }
     },
     {
@@ -1090,12 +1090,12 @@
       "website": {
         "ok": false,
         "status": 405,
-        "ms": 189
+        "ms": 92
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 427
+        "ms": 444
       }
     },
     {
@@ -1104,12 +1104,12 @@
       "website": {
         "ok": false,
         "status": 403,
-        "ms": 281
+        "ms": 181
       },
       "docs": {
         "ok": false,
         "status": 403,
-        "ms": 173
+        "ms": 188
       }
     },
     {
@@ -1118,12 +1118,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 127
+        "ms": 120
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 95
+        "ms": 105
       }
     },
     {
@@ -1132,12 +1132,12 @@
       "website": {
         "ok": false,
         "status": 403,
-        "ms": 148
+        "ms": 65
       },
       "docs": {
         "ok": false,
         "status": 403,
-        "ms": 141
+        "ms": 40
       }
     },
     {
@@ -1146,12 +1146,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 255
+        "ms": 675
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 167
+        "ms": 166
       }
     },
     {
@@ -1160,12 +1160,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 304
+        "ms": 326
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 333
+        "ms": 330
       }
     },
     {
@@ -1174,12 +1174,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 245
+        "ms": 91
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 515
+        "ms": 298
       }
     },
     {
@@ -1188,12 +1188,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 81
+        "ms": 77
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 333
+        "ms": 398
       }
     },
     {
@@ -1202,91 +1202,7 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 250
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 231
-      }
-    },
-    {
-      "id": "trello",
-      "name": "Trello API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 28
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 191
-      }
-    },
-    {
-      "id": "themealdb",
-      "name": "TheMealDB",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 209
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 200
-      }
-    },
-    {
-      "id": "crossref",
-      "name": "Crossref",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 159
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 138
-      }
-    },
-    {
-      "id": "openalex",
-      "name": "OpenAlex",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 119
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 299
-      }
-    },
-    {
-      "id": "orcid",
-      "name": "ORCID API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 143
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 163
-      }
-    },
-    {
-      "id": "semantic-scholar",
-      "name": "Semantic Scholar API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 106
+        "ms": 189
       },
       "docs": {
         "ok": true,
@@ -1295,54 +1211,26 @@
       }
     },
     {
-      "id": "nasa-earthdata",
-      "name": "NASA Earthdata APIs",
+      "id": "trello",
+      "name": "Trello API",
       "website": {
-        "ok": false,
-        "status": 403,
-        "ms": 97
-      },
-      "docs": {
-        "ok": false,
-        "status": 403,
-        "ms": 69
-      }
-    },
-    {
-      "id": "usgs",
-      "name": "USGS APIs",
-      "website": {
-        "ok": false,
-        "status": 403,
-        "ms": 116
-      },
-      "docs": {
-        "ok": false,
-        "status": 403,
-        "ms": 9
-      }
-    },
-    {
-      "id": "abuseipdb",
-      "name": "AbuseIPDB API",
-      "website": {
-        "ok": false,
-        "status": 403,
-        "ms": 113
+        "ok": true,
+        "status": 200,
+        "ms": 38
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 151
+        "ms": 522
       }
     },
     {
-      "id": "virustotal",
-      "name": "VirusTotal API",
+      "id": "themealdb",
+      "name": "TheMealDB",
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 208
+        "ms": 182
       },
       "docs": {
         "ok": true,
@@ -1351,17 +1239,129 @@
       }
     },
     {
+      "id": "crossref",
+      "name": "Crossref",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 205
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 202
+      }
+    },
+    {
+      "id": "openalex",
+      "name": "OpenAlex",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 121
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 137
+      }
+    },
+    {
+      "id": "orcid",
+      "name": "ORCID API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 104
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 84
+      }
+    },
+    {
+      "id": "semantic-scholar",
+      "name": "Semantic Scholar API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 60
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 50
+      }
+    },
+    {
+      "id": "nasa-earthdata",
+      "name": "NASA Earthdata APIs",
+      "website": {
+        "ok": false,
+        "status": 403,
+        "ms": 65
+      },
+      "docs": {
+        "ok": false,
+        "status": 403,
+        "ms": 35
+      }
+    },
+    {
+      "id": "usgs",
+      "name": "USGS APIs",
+      "website": {
+        "ok": false,
+        "status": 403,
+        "ms": 81
+      },
+      "docs": {
+        "ok": false,
+        "status": 403,
+        "ms": 25
+      }
+    },
+    {
+      "id": "abuseipdb",
+      "name": "AbuseIPDB API",
+      "website": {
+        "ok": false,
+        "status": 403,
+        "ms": 47
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 55
+      }
+    },
+    {
+      "id": "virustotal",
+      "name": "VirusTotal API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 137
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 132
+      }
+    },
+    {
       "id": "bluesky",
       "name": "Bluesky API",
       "website": {
         "ok": false,
         "status": 405,
-        "ms": 86
+        "ms": 165
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 356
+        "ms": 131
       }
     },
     {
@@ -1370,12 +1370,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 79
+        "ms": 70
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 552
+        "ms": 813
       }
     },
     {
@@ -1384,77 +1384,7 @@
       "website": {
         "ok": false,
         "status": 403,
-        "ms": 65
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 195
-      }
-    },
-    {
-      "id": "football-data",
-      "name": "football-data.org",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 499
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 346
-      }
-    },
-    {
-      "id": "thesportsdb",
-      "name": "TheSportsDB",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 263
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 187
-      }
-    },
-    {
-      "id": "fakestore",
-      "name": "Fake Store API",
-      "website": {
-        "ok": false,
-        "status": 403,
-        "ms": 147
-      },
-      "docs": {
-        "ok": false,
-        "status": 403,
-        "ms": 107
-      }
-    },
-    {
-      "id": "httpbin",
-      "name": "httpbin",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 71
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 70
-      }
-    },
-    {
-      "id": "jsonplaceholder",
-      "name": "JSONPlaceholder",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 97
+        "ms": 34
       },
       "docs": {
         "ok": true,
@@ -1463,17 +1393,87 @@
       }
     },
     {
+      "id": "football-data",
+      "name": "football-data.org",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 698
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 507
+      }
+    },
+    {
+      "id": "thesportsdb",
+      "name": "TheSportsDB",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 251
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 196
+      }
+    },
+    {
+      "id": "fakestore",
+      "name": "Fake Store API",
+      "website": {
+        "ok": false,
+        "status": 403,
+        "ms": 62
+      },
+      "docs": {
+        "ok": false,
+        "status": 403,
+        "ms": 30
+      }
+    },
+    {
+      "id": "httpbin",
+      "name": "httpbin",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 199
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 194
+      }
+    },
+    {
+      "id": "jsonplaceholder",
+      "name": "JSONPlaceholder",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 32
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 57
+      }
+    },
+    {
       "id": "reqres",
       "name": "ReqRes",
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 124
+        "ms": 299
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 261
+        "ms": 284
       }
     },
     {
@@ -1482,12 +1482,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 273
+        "ms": 481
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 2371
+        "ms": 451
       }
     },
     {
@@ -1496,13 +1496,13 @@
       "website": {
         "ok": false,
         "status": 0,
-        "ms": 529,
+        "ms": 371,
         "error": "fetch failed"
       },
       "docs": {
         "ok": false,
         "status": 0,
-        "ms": 343,
+        "ms": 195,
         "error": "fetch failed"
       }
     },
@@ -1512,12 +1512,12 @@
       "website": {
         "ok": false,
         "status": 405,
-        "ms": 58
+        "ms": 143
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 86
+        "ms": 149
       }
     },
     {
@@ -1526,12 +1526,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 200
+        "ms": 111
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 107
+        "ms": 68
       }
     },
     {
@@ -1540,12 +1540,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 487
+        "ms": 627
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 989
+        "ms": 1090
       }
     },
     {
@@ -1554,12 +1554,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 219
+        "ms": 168
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 230
+        "ms": 128
       }
     },
     {
@@ -1568,12 +1568,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 303
+        "ms": 1677
       },
       "docs": {
         "ok": false,
         "status": 404,
-        "ms": 224
+        "ms": 1353
       }
     },
     {
@@ -1582,12 +1582,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 977
+        "ms": 631
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 702
+        "ms": 1262
       }
     },
     {
@@ -1596,12 +1596,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 159
+        "ms": 87
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 182
+        "ms": 106
       }
     },
     {
@@ -1610,12 +1610,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 106
+        "ms": 120
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 323
+        "ms": 354
       }
     },
     {
@@ -1624,12 +1624,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 331
+        "ms": 529
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 420
+        "ms": 703
       }
     }
   ]
