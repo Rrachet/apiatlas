@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T16:33:49.959Z",
+  "checked_at": "2026-12-17T12:12:09.227Z",
   "total": 116,
   "healthy": 95,
   "failed": 21,
@@ -10,12 +10,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 115
+        "ms": 183
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 201
+        "ms": 494
       }
     },
     {
@@ -24,12 +24,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 208
+        "ms": 295
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 380
+        "ms": 255
       }
     },
     {
@@ -38,12 +38,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 539
+        "ms": 863
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 327
+        "ms": 376
       }
     },
     {
@@ -52,12 +52,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 38
+        "ms": 84
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 60
+        "ms": 284
       }
     },
     {
@@ -66,12 +66,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 83
+        "ms": 140
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 135
+        "ms": 317
       }
     },
     {
@@ -80,217 +80,7 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 210
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 39
-      }
-    },
-    {
-      "id": "cat-facts",
-      "name": "Cat Facts API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 637
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 219
-      }
-    },
-    {
-      "id": "cataas",
-      "name": "Cataas",
-      "website": {
-        "ok": false,
-        "status": 404,
-        "ms": 370
-      },
-      "docs": {
-        "ok": false,
-        "status": 404,
-        "ms": 332
-      }
-    },
-    {
-      "id": "dog-ceo",
-      "name": "Dog CEO API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 375
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 500
-      }
-    },
-    {
-      "id": "http-dogs",
-      "name": "HTTP Dogs",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 182
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 141
-      }
-    },
-    {
-      "id": "anilist",
-      "name": "AniList API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 107
-      },
-      "docs": {
-        "ok": false,
-        "status": 404,
-        "ms": 43
-      }
-    },
-    {
-      "id": "jikan",
-      "name": "Jikan",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 55
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 130
-      }
-    },
-    {
-      "id": "google-books",
-      "name": "Google Books API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 39
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 621
-      }
-    },
-    {
-      "id": "open-library",
-      "name": "Open Library API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 462
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 450
-      }
-    },
-    {
-      "id": "clearbit-logo",
-      "name": "Clearbit Logo API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 87
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 550
-      }
-    },
-    {
-      "id": "domainsdb",
-      "name": "DomainsDB",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 308
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 228
-      }
-    },
-    {
-      "id": "holidayapi",
-      "name": "Holiday API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 225
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 110
-      }
-    },
-    {
-      "id": "aws",
-      "name": "AWS APIs",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 259
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 50
-      }
-    },
-    {
-      "id": "cloudflare",
-      "name": "Cloudflare API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 50
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 71
-      }
-    },
-    {
-      "id": "google-cloud",
-      "name": "Google Cloud APIs",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 184
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 188
-      }
-    },
-    {
-      "id": "shopify",
-      "name": "Shopify Admin API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 68
+        "ms": 490
       },
       "docs": {
         "ok": true,
@@ -299,17 +89,227 @@
       }
     },
     {
+      "id": "cat-facts",
+      "name": "Cat Facts API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 198
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 143
+      }
+    },
+    {
+      "id": "cataas",
+      "name": "Cataas",
+      "website": {
+        "ok": false,
+        "status": 404,
+        "ms": 459
+      },
+      "docs": {
+        "ok": false,
+        "status": 404,
+        "ms": 453
+      }
+    },
+    {
+      "id": "dog-ceo",
+      "name": "Dog CEO API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 486
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 502
+      }
+    },
+    {
+      "id": "http-dogs",
+      "name": "HTTP Dogs",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 330
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 78
+      }
+    },
+    {
+      "id": "anilist",
+      "name": "AniList API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 219
+      },
+      "docs": {
+        "ok": false,
+        "status": 404,
+        "ms": 129
+      }
+    },
+    {
+      "id": "jikan",
+      "name": "Jikan",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 500
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 530
+      }
+    },
+    {
+      "id": "google-books",
+      "name": "Google Books API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 165
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 492
+      }
+    },
+    {
+      "id": "open-library",
+      "name": "Open Library API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 526
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 517
+      }
+    },
+    {
+      "id": "clearbit-logo",
+      "name": "Clearbit Logo API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 165
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 758
+      }
+    },
+    {
+      "id": "domainsdb",
+      "name": "DomainsDB",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 317
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 175
+      }
+    },
+    {
+      "id": "holidayapi",
+      "name": "Holiday API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 181
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 116
+      }
+    },
+    {
+      "id": "aws",
+      "name": "AWS APIs",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 271
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 202
+      }
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 155
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 177
+      }
+    },
+    {
+      "id": "google-cloud",
+      "name": "Google Cloud APIs",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 280
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 249
+      }
+    },
+    {
+      "id": "shopify",
+      "name": "Shopify Admin API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 117
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 358
+      }
+    },
+    {
       "id": "woocommerce",
       "name": "WooCommerce REST API",
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 18
+        "ms": 107
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 222
+        "ms": 273
       }
     },
     {
@@ -318,12 +318,12 @@
       "website": {
         "ok": true,
         "status": 202,
-        "ms": 144
+        "ms": 229
       },
       "docs": {
         "ok": true,
         "status": 202,
-        "ms": 583
+        "ms": 403
       }
     },
     {
@@ -332,12 +332,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 71
+        "ms": 122
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 361
+        "ms": 503
       }
     },
     {
@@ -346,12 +346,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 114
+        "ms": 143
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 242
+        "ms": 165
       }
     },
     {
@@ -360,12 +360,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 53
+        "ms": 237
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 26
+        "ms": 80
       }
     },
     {
@@ -374,12 +374,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 571
+        "ms": 213
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 110
+        "ms": 426
       }
     },
     {
@@ -388,12 +388,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 57
+        "ms": 116
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 151
+        "ms": 629
       }
     },
     {
@@ -402,12 +402,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 64
+        "ms": 162
       },
       "docs": {
         "ok": false,
         "status": 404,
-        "ms": 95
+        "ms": 293
       }
     },
     {
@@ -416,12 +416,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 16
+        "ms": 127
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 15
+        "ms": 81
       }
     },
     {
@@ -430,12 +430,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 162
+        "ms": 324
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 63
+        "ms": 189
       }
     },
     {
@@ -444,12 +444,12 @@
       "website": {
         "ok": false,
         "status": 403,
-        "ms": 26
+        "ms": 127
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 996
+        "ms": 747
       }
     },
     {
@@ -458,12 +458,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 105
+        "ms": 248
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 56
+        "ms": 236
       }
     },
     {
@@ -472,12 +472,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 139
+        "ms": 159
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 117
+        "ms": 295
       }
     },
     {
@@ -486,12 +486,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 85
+        "ms": 782
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 577
+        "ms": 611
       }
     },
     {
@@ -500,12 +500,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 453
+        "ms": 665
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 23
+        "ms": 114
       }
     },
     {
@@ -514,12 +514,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 115
+        "ms": 135
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 54
+        "ms": 69
       }
     },
     {
@@ -528,12 +528,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 232
+        "ms": 147
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 150
+        "ms": 272
       }
     },
     {
@@ -542,12 +542,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 130
+        "ms": 146
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 242
+        "ms": 250
       }
     },
     {
@@ -556,12 +556,12 @@
       "website": {
         "ok": false,
         "status": 403,
-        "ms": 56
+        "ms": 128
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 181
+        "ms": 1008
       }
     },
     {
@@ -570,12 +570,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 67
+        "ms": 116
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 194
+        "ms": 537
       }
     },
     {
@@ -584,13 +584,13 @@
       "website": {
         "ok": false,
         "status": 0,
-        "ms": 2951,
+        "ms": 2432,
         "error": "fetch failed"
       },
       "docs": {
         "ok": false,
         "status": 0,
-        "ms": 3278,
+        "ms": 2324,
         "error": "fetch failed"
       }
     },
@@ -600,217 +600,7 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 269
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 189
-      }
-    },
-    {
-      "id": "polygon",
-      "name": "Polygon.io API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 222
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 95
-      }
-    },
-    {
-      "id": "themealdb",
-      "name": "TheMealDB",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 172
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 303
-      }
-    },
-    {
-      "id": "cheapshark",
-      "name": "CheapShark API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 185
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 890
-      }
-    },
-    {
-      "id": "pokeapi",
-      "name": "PokéAPI",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 51
-      },
-      "docs": {
-        "ok": false,
-        "status": 404,
-        "ms": 141
-      }
-    },
-    {
-      "id": "rawg",
-      "name": "RAWG Video Games Database API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 2830
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 137
-      }
-    },
-    {
-      "id": "nominatim",
-      "name": "Nominatim",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 431
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 1082
-      }
-    },
-    {
-      "id": "opencage",
-      "name": "OpenCage Geocoding API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 269
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 251
-      }
-    },
-    {
-      "id": "data-gov",
-      "name": "Data.gov APIs",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 283
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 416
-      }
-    },
-    {
-      "id": "nasa",
-      "name": "NASA APIs",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 414
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 312
-      }
-    },
-    {
-      "id": "rest-countries",
-      "name": "REST Countries",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 496
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 410
-      }
-    },
-    {
-      "id": "us-census",
-      "name": "U.S. Census API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 131
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 84
-      }
-    },
-    {
-      "id": "disease-sh",
-      "name": "Disease.sh",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 298
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 372
-      }
-    },
-    {
-      "id": "open-fda",
-      "name": "openFDA",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 119
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 144
-      }
-    },
-    {
-      "id": "picsum",
-      "name": "Lorem Picsum",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 152
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 139
-      }
-    },
-    {
-      "id": "unsplash",
-      "name": "Unsplash API",
-      "website": {
-        "ok": false,
-        "status": 401,
-        "ms": 805
+        "ms": 240
       },
       "docs": {
         "ok": true,
@@ -819,409 +609,17 @@
       }
     },
     {
-      "id": "wikimedia",
-      "name": "Wikimedia APIs",
+      "id": "polygon",
+      "name": "Polygon.io API",
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 55
+        "ms": 504
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 279
-      }
-    },
-    {
-      "id": "deepl",
-      "name": "DeepL API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 222
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 233
-      }
-    },
-    {
-      "id": "google-translate",
-      "name": "Google Cloud Translation API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 195
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 698
-      }
-    },
-    {
-      "id": "ip-api",
-      "name": "IP-API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 22
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 17
-      }
-    },
-    {
-      "id": "ipinfo",
-      "name": "IPinfo API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 300
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 83
-      }
-    },
-    {
-      "id": "geocoding-api",
-      "name": "Geocoding API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 64
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 48
-      }
-    },
-    {
-      "id": "google-maps",
-      "name": "Google Maps Platform",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 83
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 883
-      }
-    },
-    {
-      "id": "mapbox",
-      "name": "Mapbox APIs",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 190
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 148
-      }
-    },
-    {
-      "id": "nominatim",
-      "name": "Nominatim",
-      "website": {
-        "ok": false,
-        "status": 403,
-        "ms": 25
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 490
-      }
-    },
-    {
-      "id": "openrouteservice",
-      "name": "openrouteservice",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 1154
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 900
-      }
-    },
-    {
-      "id": "openstreetmap",
-      "name": "OpenStreetMap APIs",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 137
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 393
-      }
-    },
-    {
-      "id": "telegram-bot",
-      "name": "Telegram Bot API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 878
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 642
-      }
-    },
-    {
-      "id": "twilio",
-      "name": "Twilio API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 193
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 67
-      }
-    },
-    {
-      "id": "nager-date",
-      "name": "Nager.Date",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 335
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 230
-      }
-    },
-    {
-      "id": "lastfm",
-      "name": "Last.fm API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 209
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 123
-      }
-    },
-    {
-      "id": "musicbrainz",
-      "name": "MusicBrainz API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 418
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 297
-      }
-    },
-    {
-      "id": "spotify",
-      "name": "Spotify Web API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 65
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 97
-      }
-    },
-    {
-      "id": "gnews",
-      "name": "GNews API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 44
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 66
-      }
-    },
-    {
-      "id": "guardian",
-      "name": "Guardian Open Platform",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 146
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 70
-      }
-    },
-    {
-      "id": "hacker-news",
-      "name": "Hacker News API",
-      "website": {
-        "ok": false,
-        "status": 405,
-        "ms": 328
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 1041
-      }
-    },
-    {
-      "id": "new-york-times",
-      "name": "New York Times API",
-      "website": {
-        "ok": false,
-        "status": 403,
-        "ms": 232
-      },
-      "docs": {
-        "ok": false,
-        "status": 403,
-        "ms": 133
-      }
-    },
-    {
-      "id": "newsapi",
-      "name": "NewsAPI",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 90
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 83
-      }
-    },
-    {
-      "id": "europeana",
-      "name": "Europeana API",
-      "website": {
-        "ok": false,
-        "status": 403,
-        "ms": 50
-      },
-      "docs": {
-        "ok": false,
-        "status": 403,
-        "ms": 60
-      }
-    },
-    {
-      "id": "transport-api",
-      "name": "TransportAPI",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 312
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 129
-      }
-    },
-    {
-      "id": "paypal",
-      "name": "PayPal REST API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 410
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 503
-      }
-    },
-    {
-      "id": "stripe",
-      "name": "Stripe API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 165
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 415
-      }
-    },
-    {
-      "id": "notion",
-      "name": "Notion API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 88
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 316
-      }
-    },
-    {
-      "id": "slack",
-      "name": "Slack Web API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 168
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 177
-      }
-    },
-    {
-      "id": "trello",
-      "name": "Trello API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 40
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 164
+        "ms": 386
       }
     },
     {
@@ -1230,259 +628,133 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 734
+        "ms": 355
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 127
+        "ms": 286
       }
     },
     {
-      "id": "crossref",
-      "name": "Crossref",
+      "id": "cheapshark",
+      "name": "CheapShark API",
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 258
+        "ms": 208
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 24
+        "ms": 323
       }
     },
     {
-      "id": "openalex",
-      "name": "OpenAlex",
+      "id": "pokeapi",
+      "name": "PokéAPI",
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 851
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 344
-      }
-    },
-    {
-      "id": "orcid",
-      "name": "ORCID API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 46
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 54
-      }
-    },
-    {
-      "id": "semantic-scholar",
-      "name": "Semantic Scholar API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 116
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 113
-      }
-    },
-    {
-      "id": "nasa-earthdata",
-      "name": "NASA Earthdata APIs",
-      "website": {
-        "ok": false,
-        "status": 403,
-        "ms": 120
+        "ms": 134
       },
       "docs": {
         "ok": false,
-        "status": 403,
-        "ms": 38
+        "status": 404,
+        "ms": 72
       }
     },
     {
-      "id": "usgs",
-      "name": "USGS APIs",
+      "id": "rawg",
+      "name": "RAWG Video Games Database API",
       "website": {
-        "ok": false,
-        "status": 403,
-        "ms": 86
-      },
-      "docs": {
-        "ok": false,
-        "status": 403,
-        "ms": 11
-      }
-    },
-    {
-      "id": "abuseipdb",
-      "name": "AbuseIPDB API",
-      "website": {
-        "ok": false,
-        "status": 403,
-        "ms": 67
+        "ok": true,
+        "status": 200,
+        "ms": 6909
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 108
+        "ms": 205
       }
     },
     {
-      "id": "virustotal",
-      "name": "VirusTotal API",
+      "id": "nominatim",
+      "name": "Nominatim",
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 142
+        "ms": 1093
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 113
+        "ms": 954
       }
     },
     {
-      "id": "bluesky",
-      "name": "Bluesky API",
+      "id": "opencage",
+      "name": "OpenCage Geocoding API",
       "website": {
-        "ok": false,
-        "status": 405,
-        "ms": 50
+        "ok": true,
+        "status": 200,
+        "ms": 548
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 295
+        "ms": 551
       }
     },
     {
-      "id": "discord",
-      "name": "Discord API",
+      "id": "data-gov",
+      "name": "Data.gov APIs",
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 64
+        "ms": 2725
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 431
+        "ms": 284
       }
     },
     {
-      "id": "reddit",
-      "name": "Reddit API",
+      "id": "nasa",
+      "name": "NASA APIs",
       "website": {
-        "ok": false,
-        "status": 403,
-        "ms": 32
+        "ok": true,
+        "status": 200,
+        "ms": 356
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 130
+        "ms": 165
       }
     },
     {
-      "id": "football-data",
-      "name": "football-data.org",
+      "id": "rest-countries",
+      "name": "REST Countries",
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 571
+        "ms": 402
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 321
+        "ms": 353
       }
     },
     {
-      "id": "thesportsdb",
-      "name": "TheSportsDB",
+      "id": "us-census",
+      "name": "U.S. Census API",
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 209
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 124
-      }
-    },
-    {
-      "id": "fakestore",
-      "name": "Fake Store API",
-      "website": {
-        "ok": false,
-        "status": 403,
-        "ms": 173
-      },
-      "docs": {
-        "ok": false,
-        "status": 403,
-        "ms": 113
-      }
-    },
-    {
-      "id": "httpbin",
-      "name": "httpbin",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 20
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 14
-      }
-    },
-    {
-      "id": "jsonplaceholder",
-      "name": "JSONPlaceholder",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 78
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 244
-      }
-    },
-    {
-      "id": "reqres",
-      "name": "ReqRes",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 35
-      },
-      "docs": {
-        "ok": true,
-        "status": 200,
-        "ms": 223
-      }
-    },
-    {
-      "id": "aviationstack",
-      "name": "Aviationstack API",
-      "website": {
-        "ok": true,
-        "status": 200,
-        "ms": 83
+        "ms": 210
       },
       "docs": {
         "ok": true,
@@ -1491,18 +763,746 @@
       }
     },
     {
+      "id": "disease-sh",
+      "name": "Disease.sh",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 683
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 1185
+      }
+    },
+    {
+      "id": "open-fda",
+      "name": "openFDA",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 241
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 341
+      }
+    },
+    {
+      "id": "picsum",
+      "name": "Lorem Picsum",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 241
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 209
+      }
+    },
+    {
+      "id": "unsplash",
+      "name": "Unsplash API",
+      "website": {
+        "ok": false,
+        "status": 401,
+        "ms": 437
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 308
+      }
+    },
+    {
+      "id": "wikimedia",
+      "name": "Wikimedia APIs",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 128
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 171
+      }
+    },
+    {
+      "id": "deepl",
+      "name": "DeepL API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 342
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 331
+      }
+    },
+    {
+      "id": "google-translate",
+      "name": "Google Cloud Translation API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 272
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 1176
+      }
+    },
+    {
+      "id": "ip-api",
+      "name": "IP-API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 228
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 157
+      }
+    },
+    {
+      "id": "ipinfo",
+      "name": "IPinfo API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 145
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 76
+      }
+    },
+    {
+      "id": "geocoding-api",
+      "name": "Geocoding API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 234
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 166
+      }
+    },
+    {
+      "id": "google-maps",
+      "name": "Google Maps Platform",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 366
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 780
+      }
+    },
+    {
+      "id": "mapbox",
+      "name": "Mapbox APIs",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 317
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 218
+      }
+    },
+    {
+      "id": "nominatim",
+      "name": "Nominatim",
+      "website": {
+        "ok": false,
+        "status": 403,
+        "ms": 98
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 471
+      }
+    },
+    {
+      "id": "openrouteservice",
+      "name": "openrouteservice",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 1342
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 1362
+      }
+    },
+    {
+      "id": "openstreetmap",
+      "name": "OpenStreetMap APIs",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 252
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 522
+      }
+    },
+    {
+      "id": "telegram-bot",
+      "name": "Telegram Bot API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 619
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 685
+      }
+    },
+    {
+      "id": "twilio",
+      "name": "Twilio API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 213
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 118
+      }
+    },
+    {
+      "id": "nager-date",
+      "name": "Nager.Date",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 366
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 152
+      }
+    },
+    {
+      "id": "lastfm",
+      "name": "Last.fm API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 173
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 151
+      }
+    },
+    {
+      "id": "musicbrainz",
+      "name": "MusicBrainz API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 491
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 403
+      }
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify Web API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 123
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 161
+      }
+    },
+    {
+      "id": "gnews",
+      "name": "GNews API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 232
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 482
+      }
+    },
+    {
+      "id": "guardian",
+      "name": "Guardian Open Platform",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 221
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 225
+      }
+    },
+    {
+      "id": "hacker-news",
+      "name": "Hacker News API",
+      "website": {
+        "ok": false,
+        "status": 405,
+        "ms": 406
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 498
+      }
+    },
+    {
+      "id": "new-york-times",
+      "name": "New York Times API",
+      "website": {
+        "ok": false,
+        "status": 403,
+        "ms": 264
+      },
+      "docs": {
+        "ok": false,
+        "status": 403,
+        "ms": 199
+      }
+    },
+    {
+      "id": "newsapi",
+      "name": "NewsAPI",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 288
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 141
+      }
+    },
+    {
+      "id": "europeana",
+      "name": "Europeana API",
+      "website": {
+        "ok": false,
+        "status": 403,
+        "ms": 117
+      },
+      "docs": {
+        "ok": false,
+        "status": 403,
+        "ms": 122
+      }
+    },
+    {
+      "id": "transport-api",
+      "name": "TransportAPI",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 491
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 216
+      }
+    },
+    {
+      "id": "paypal",
+      "name": "PayPal REST API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 287
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 400
+      }
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 229
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 530
+      }
+    },
+    {
+      "id": "notion",
+      "name": "Notion API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 142
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 535
+      }
+    },
+    {
+      "id": "slack",
+      "name": "Slack Web API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 336
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 279
+      }
+    },
+    {
+      "id": "trello",
+      "name": "Trello API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 91
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 385
+      }
+    },
+    {
+      "id": "themealdb",
+      "name": "TheMealDB",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 305
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 186
+      }
+    },
+    {
+      "id": "crossref",
+      "name": "Crossref",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 177
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 131
+      }
+    },
+    {
+      "id": "openalex",
+      "name": "OpenAlex",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 332
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 243
+      }
+    },
+    {
+      "id": "orcid",
+      "name": "ORCID API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 154
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 205
+      }
+    },
+    {
+      "id": "semantic-scholar",
+      "name": "Semantic Scholar API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 140
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 135
+      }
+    },
+    {
+      "id": "nasa-earthdata",
+      "name": "NASA Earthdata APIs",
+      "website": {
+        "ok": false,
+        "status": 403,
+        "ms": 174
+      },
+      "docs": {
+        "ok": false,
+        "status": 403,
+        "ms": 106
+      }
+    },
+    {
+      "id": "usgs",
+      "name": "USGS APIs",
+      "website": {
+        "ok": false,
+        "status": 403,
+        "ms": 193
+      },
+      "docs": {
+        "ok": false,
+        "status": 403,
+        "ms": 59
+      }
+    },
+    {
+      "id": "abuseipdb",
+      "name": "AbuseIPDB API",
+      "website": {
+        "ok": false,
+        "status": 403,
+        "ms": 113
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 125
+      }
+    },
+    {
+      "id": "virustotal",
+      "name": "VirusTotal API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 296
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 176
+      }
+    },
+    {
+      "id": "bluesky",
+      "name": "Bluesky API",
+      "website": {
+        "ok": false,
+        "status": 405,
+        "ms": 144
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 539
+      }
+    },
+    {
+      "id": "discord",
+      "name": "Discord API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 161
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 618
+      }
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit API",
+      "website": {
+        "ok": false,
+        "status": 403,
+        "ms": 127
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 347
+      }
+    },
+    {
+      "id": "football-data",
+      "name": "football-data.org",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 609
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 593
+      }
+    },
+    {
+      "id": "thesportsdb",
+      "name": "TheSportsDB",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 395
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 194
+      }
+    },
+    {
+      "id": "fakestore",
+      "name": "Fake Store API",
+      "website": {
+        "ok": false,
+        "status": 403,
+        "ms": 119
+      },
+      "docs": {
+        "ok": false,
+        "status": 403,
+        "ms": 61
+      }
+    },
+    {
+      "id": "httpbin",
+      "name": "httpbin",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 176
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 139
+      }
+    },
+    {
+      "id": "jsonplaceholder",
+      "name": "JSONPlaceholder",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 119
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 162
+      }
+    },
+    {
+      "id": "reqres",
+      "name": "ReqRes",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 95
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 282
+      }
+    },
+    {
+      "id": "aviationstack",
+      "name": "Aviationstack API",
+      "website": {
+        "ok": true,
+        "status": 200,
+        "ms": 138
+      },
+      "docs": {
+        "ok": true,
+        "status": 200,
+        "ms": 379
+      }
+    },
+    {
       "id": "opentripmap",
       "name": "OpenTripMap API",
       "website": {
         "ok": false,
         "status": 0,
-        "ms": 616,
+        "ms": 577,
         "error": "fetch failed"
       },
       "docs": {
         "ok": false,
         "status": 0,
-        "ms": 526,
+        "ms": 444,
         "error": "fetch failed"
       }
     },
@@ -1512,12 +1512,12 @@
       "website": {
         "ok": false,
         "status": 405,
-        "ms": 95
+        "ms": 175
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 87
+        "ms": 152
       }
     },
     {
@@ -1526,12 +1526,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 122
+        "ms": 295
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 166
+        "ms": 135
       }
     },
     {
@@ -1540,12 +1540,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 513
+        "ms": 645
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 995
+        "ms": 1347
       }
     },
     {
@@ -1554,12 +1554,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 100
+        "ms": 282
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 165
+        "ms": 125
       }
     },
     {
@@ -1568,12 +1568,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 421
+        "ms": 469
       },
       "docs": {
         "ok": false,
         "status": 404,
-        "ms": 247
+        "ms": 377
       }
     },
     {
@@ -1582,12 +1582,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 1459
+        "ms": 828
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 1388
+        "ms": 1129
       }
     },
     {
@@ -1596,12 +1596,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 126
+        "ms": 138
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 190
+        "ms": 127
       }
     },
     {
@@ -1610,12 +1610,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 81
+        "ms": 147
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 391
+        "ms": 420
       }
     },
     {
@@ -1624,12 +1624,12 @@
       "website": {
         "ok": true,
         "status": 200,
-        "ms": 175
+        "ms": 364
       },
       "docs": {
         "ok": true,
         "status": 200,
-        "ms": 318
+        "ms": 601
       }
     }
   ]
